@@ -4,12 +4,12 @@
  * und hier einen weiteren Eintrag ergänzen.
  */
 const SOUND_LIBRARY = [
-  { file: "https://www.fahrschule-alfonso.ch/wp-content/uploads/2026/07/bruahh_brrrh.mp3", label: "🫧🫧🫧🫧", symbol: "🫧", coins: 20 },
-  { file: "https://www.fahrschule-alfonso.ch/wp-content/uploads/2026/07/bruahhh.mp3", label: "🦴🦴🦴🦴", symbol: "🦴", coins: 10 },
-  { file: "https://www.fahrschule-alfonso.ch/wp-content/uploads/2026/07/chuhhp.mp3", label: "🐽🐽🐽🐽", symbol: "🐽", coins: 5 },
-  { file: "https://www.fahrschule-alfonso.ch/wp-content/uploads/2026/07/huachp.mp3", label: "😼😼😼😼", symbol: "😼", coins: 0 },
-  { file: "https://www.fahrschule-alfonso.ch/wp-content/uploads/2026/07/luuhhp.mp3", label: "👣👣👣👣", symbol: "👣", coins: 15 },
-  { file: "https://www.fahrschule-alfonso.ch/wp-content/uploads/2026/07/phuph.mp3", label: "💨💨💨💨", symbol: "💨", coins: 0 },
+  { file: "audio/bruahh_brrrh.mp3", label: "🫧🫧🫧🫧", symbol: "🫧", coins: 20 },
+  { file: "audio/bruahhh.mp3", label: "🦴🦴🦴🦴", symbol: "🦴", coins: 10 },
+  { file: "audio/chuhhp.mp3", label: "🐽🐽🐽🐽", symbol: "🐽", coins: 5 },
+  { file: "audio/huachp.mp3", label: "😼😼😼😼", symbol: "😼", coins: 0 },
+  { file: "audio/luuhhp.mp3", label: "👣👣👣👣", symbol: "👣", coins: 15 },
+  { file: "audio/phuph.mp3", label: "💨💨💨💨", symbol: "💨", coins: 0 },
 ];
 
 // === Coins System ===
